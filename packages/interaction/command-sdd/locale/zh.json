@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SDD 命令",
+    "description": "列出 mai-specs 中的 Feature 及其产物，并打开当前规格文档。"
+  }
+}

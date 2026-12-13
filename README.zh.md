@@ -10,15 +10,16 @@ DeepSeek Harness（`dsh`）是由 [DeepSeek AI](https://deepseek.com) 开发的�
 
 <a id="homework"></a>
 
-## 作业入口（进行中）
+## 作业入口（已实现）
 
-> **状态：进行中，尚未完成。** 本 Fork 用于极客邦「企业级Agent工程架构实战营」作业一《用 my-ai-infra SDD 为 DSH 开发一个插件》，作业内容在 `homework-1` 分支，由 my-ai-infra 的 SDD 流程开发。插件仍在实现中，运行命令尚未写入；这段说明被替换之前请勿评审。
+> **状态：已实现，并通过 my-ai-infra SDD 流程验证。** 本 Fork 用于极客邦「企业级Agent工程架构实战营」作业一《用 my-ai-infra SDD 为 DSH 开发一个插件》，作业内容在 `homework-1` 分支。`/sdd` 命令已实现，具备 Host 与浏览器半边测试，并通过 typecheck、lint 与包构建验证。
 
 | 项 | 内容 |
 |---|---|
 | 插件用途 | `/sdd` 斜杠命令：查看 `mai-specs/` 中各 Feature 的阶段与产物；`/sdd <编号>` 查看单个 Feature 的详情，并在右侧文档预览中打开它的规格文档。侧栏面板与流程阶段启动不在本期范围。 |
-| SDD 过程文档 | `mai-specs/999-sdd-command/`：简报、PRD、技术设计、设计评审和测试计划，实现与验收记录也会放在这个目录。 |
-| 运行命令 | 插件实现并验收后，在本节补充依赖安装、配置、启动和验证命令。 |
+| SDD 过程文档 | `mai-specs/999-sdd-command/`：简报、PRD、技术设计、设计评审、测试计划与代码评审。 |
+| 运行 | 需要 Node.js 24.22.3 及以上的 24.x，并用 `corepack enable` 启用 pnpm。依次执行 `pnpm install`、`pnpm run build:artifacts`（或 `pnpm --dir packages/interaction/command-sdd run bundle`）、`pnpm dsh web`，打开启动时打印的地址。在 设置 → 模型 填入 DeepSeek API 密钥（创建会话需要模型），把本仓库根目录选为工作区，然后输入 `/sdd` 或 `/sdd 999`。命令在全新会话里也会执行，但结果卡片要到发出第一条消息后才显示（DSH 对所有命令如此），`/sdd <编号>` 的文档预览则会立即打开；修改 Host 插件后需重启 Web 服务。 |
+| 验证 | `pnpm exec vitest run packages/interaction/command-sdd/tests`、`pnpm run typecheck`、`pnpm run lint` 与 `pnpm run build:check`。 |
 
 ## 开发者预览
 

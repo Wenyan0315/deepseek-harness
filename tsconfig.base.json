@@ -534,6 +534,7 @@
       // session-log-export lives under session-query/, so the generated aliases map only its
       // bare name; the browser half needs this explicit subpath for source-mode dynamic imports.
       "@deepseek-ai/dsh-session-log-export/client": ["./packages/session-query/session-log-export/src/client"],
+      "@deepseek-ai/dsh-command-sdd/client": ["./packages/interaction/command-sdd/src/client"],
       "@deepseek-ai/dsh-deepseek-chat-import/client": ["./packages/account/deepseek-chat-import/src/client/index.ts"],
       "@deepseek-ai/dsh-deepseek-chat-import/types": ["./packages/account/deepseek-chat-import/src/types.ts"],
       "@deepseek-ai/dsh-session-auto-resume/client": ["./packages/experimental/session-auto-resume/src/client/index.ts"],
@@ -575,6 +576,7 @@
       "@deepseek-ai/dsh-command-compact": ["./packages/compaction/command-compact/src"],
       "@deepseek-ai/dsh-command-feedback": ["./packages/feedback/command-feedback/src"],
       "@deepseek-ai/dsh-command-goal": ["./packages/goal/command-goal/src"],
+      "@deepseek-ai/dsh-command-sdd": ["./packages/interaction/command-sdd/src"],
       "@deepseek-ai/dsh-commands": ["./packages/interaction/commands/src"],
       "@deepseek-ai/dsh-compaction": ["./packages/compaction/compaction/src"],
       "@deepseek-ai/dsh-compaction-basic": ["./packages/compaction/compaction-basic/src"],

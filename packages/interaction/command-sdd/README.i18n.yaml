@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/interaction/command-sdd/README.md
+/:
+  en: caca5ef0d3e5d2db
+  zh: ae016fa8d79bfe67
+/deepseek-ai-dsh-command-sdd:
+  en: 4bba14da55a31ad6
+  zh: 165f5a6abef82094
+/deepseek-ai-dsh-command-sdd/summary:
+  en: 5add750aeb09b8dd
+  zh: 68282e10dd79313d
+/deepseek-ai-dsh-command-sdd/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/deepseek-ai-dsh-command-sdd/use-this-package:
+  en: d6d26366b3ba1bc1
+  zh: 341df9ea4d77897c
+/deepseek-ai-dsh-command-sdd/use-this-package/commands:
+  en: b2e0b5224fb007e3
+  zh: 98babe4308368e62
+/deepseek-ai-dsh-command-sdd/use-this-package/opening-the-document:
+  en: 03441debdf26182d
+  zh: 2e7a1a54ca0a6df2
+/deepseek-ai-dsh-command-sdd/use-this-package/compose-it:
+  en: faa51f63d8d82d10
+  zh: cceff952ae531fde
+/deepseek-ai-dsh-command-sdd/understand-the-implementation:
+  en: 42b15ac6321706aa
+  zh: 7ae097f3abcc5d9c
+/deepseek-ai-dsh-command-sdd/understand-the-implementation/design:
+  en: 1c37fb6a2c8d718c
+  zh: 1fdbec81ab3faafb
+/deepseek-ai-dsh-command-sdd/understand-the-implementation/source-map:
+  en: d2df6d8ba0712a1f
+  zh: 90310d9def3b3eec
+/deepseek-ai-dsh-command-sdd/further-exploration:
+  en: be28ceb4d3c47172
+  zh: 8657ecde6db8c5e6
+/deepseek-ai-dsh-command-sdd/model-experience:
+  en: cf42acf92f34dbbe
+  zh: eafa987fd077e98a
+/deepseek-ai-dsh-command-sdd/model-experience/kv-cache-effect:
+  en: c1e636407d115dcf
+  zh: 42fa7aa183dc0769
+/deepseek-ai-dsh-command-sdd/known-limitations-and-deferred-work:
+  en: 3d3e7351f46df0f2
+  zh: 59357dc81f19338d
+/deepseek-ai-dsh-command-sdd/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

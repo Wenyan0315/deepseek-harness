@@ -10,15 +10,16 @@ Documentation: [https://deepseek-harness.github.io/deepseek-harness/](https://de
 
 <a id="homework"></a>
 
-## Homework entry (in progress)
+## Homework entry (implemented)
 
-> **Status: in progress, not finished.** This fork hosts homework assignment 1 of the Geekbang course "Enterprise Agent Engineering Architecture Bootcamp": build a DSH plugin with the my-ai-infra SDD workflow. The work lives on the `homework-1` branch and is being developed with the my-ai-infra SDD workflow. The plugin is still being implemented and the run commands have not been written yet; please do not review until this notice is replaced.
+> **Status: implemented and verified with the my-ai-infra SDD workflow.** This fork hosts homework assignment 1 of the Geekbang course "Enterprise Agent Engineering Architecture Bootcamp": build a DSH plugin with the my-ai-infra SDD workflow. The work lives on the `homework-1` branch. The `/sdd` command is implemented, covered by focused Host and browser-half tests, and verified with typecheck, lint, and the package build.
 
 | Item | Content |
 |---|---|
 | Plugin purpose | A `/sdd` slash command: show the stage and artifacts of each Feature under `mai-specs/`; `/sdd <id>` shows one Feature in detail and opens its spec documents in the right-hand document preview. A sidebar panel and stage launching are out of scope for now. |
-| SDD process documents | `mai-specs/999-sdd-command/`: brief, PRD, technical design, design review and test plan. Implementation and acceptance records will be stored there as well. |
-| Run commands | Dependency installation, configuration, start and verification commands will be added here once the plugin is implemented and accepted. |
+| SDD process documents | `mai-specs/999-sdd-command/`: brief, PRD, technical design, design review, test plan, and code review. |
+| Run | Requires Node.js 24.22.3 or a later 24.x, with pnpm enabled through `corepack enable`. Run `pnpm install`, then `pnpm run build:artifacts` (or `pnpm --dir packages/interaction/command-sdd run bundle`), then `pnpm dsh web`, and open the address printed at startup. Under Settings → Models, add a DeepSeek API key (a session needs a model), select this repository root as the workspace, and type `/sdd` or `/sdd 999`. Commands also run in a brand-new session, but their result cards only appear after the first message is sent (DSH behaves this way for every command), while the document preview of `/sdd <id>` opens immediately. Restart the Web server after changing the Host plugin. |
+| Verify | `pnpm exec vitest run packages/interaction/command-sdd/tests`, `pnpm run typecheck`, `pnpm run lint`, and `pnpm run build:check`. |
 
 ## Developer preview
 
