@@ -8,6 +8,18 @@ DeepSeek Harness（`dsh`）是由 [DeepSeek AI](https://deepseek.com) 开发的�
 
 文档：[https://deepseek-harness.github.io/deepseek-harness/](https://deepseek-harness.github.io/deepseek-harness/)
 
+<a id="homework"></a>
+
+## 作业入口（进行中）
+
+> **状态：进行中，尚未完成。** 本 Fork 用于极客邦「企业级Agent工程架构实战营」作业一《用 my-ai-infra SDD 为 DSH 开发一个插件》，作业内容在 `homework-1` 分支，由 my-ai-infra 的 SDD 流程开发。插件仍在实现中，运行命令尚未写入；这段说明被替换之前请勿评审。
+
+| 项 | 内容 |
+|---|---|
+| 插件用途 | `/sdd` 斜杠命令：查看 `mai-specs/` 中各 Feature 的阶段与产物；`/sdd <编号>` 查看单个 Feature 的详情，并在右侧文档预览中打开它的规格文档。侧栏面板与流程阶段启动不在本期范围。 |
+| SDD 过程文档 | `mai-specs/999-sdd-command/`：简报、PRD、技术设计、设计评审和测试计划，实现与验收记录也会放在这个目录。 |
+| 运行命令 | 插件实现并验收后，在本节补充依赖安装、配置、启动和验证命令。 |
+
 ## 开发者预览
 
 DeepSeek Harness 处于 _开发者预览_ 阶段，正在快速迭代。**未来将出现破坏兼容性的变更。**

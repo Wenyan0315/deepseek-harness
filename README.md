@@ -8,6 +8,18 @@ It is built on an **everything-is-a-plugin** architecture and powered by [Cordis
 
 Documentation: [https://deepseek-harness.github.io/deepseek-harness/](https://deepseek-harness.github.io/deepseek-harness/)
 
+<a id="homework"></a>
+
+## Homework entry (in progress)
+
+> **Status: in progress, not finished.** This fork hosts homework assignment 1 of the Geekbang course "Enterprise Agent Engineering Architecture Bootcamp": build a DSH plugin with the my-ai-infra SDD workflow. The work lives on the `homework-1` branch and is being developed with the my-ai-infra SDD workflow. The plugin is still being implemented and the run commands have not been written yet; please do not review until this notice is replaced.
+
+| Item | Content |
+|---|---|
+| Plugin purpose | A `/sdd` slash command: show the stage and artifacts of each Feature under `mai-specs/`; `/sdd <id>` shows one Feature in detail and opens its spec documents in the right-hand document preview. A sidebar panel and stage launching are out of scope for now. |
+| SDD process documents | `mai-specs/999-sdd-command/`: brief, PRD, technical design, design review and test plan. Implementation and acceptance records will be stored there as well. |
+| Run commands | Dependency installation, configuration, start and verification commands will be added here once the plugin is implemented and accepted. |
+
 ## Developer preview
 
 DeepSeek Harness is in _developer preview_ and iterating rapidly. **THERE WILL BE COMPATIBILITY-BREAKING CHANGES.**
